@@ -1,1 +1,1 @@
-* [chai]{http://chaijs.com/}
+* [chai](http://chaijs.com/)
