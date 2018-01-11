@@ -1,1 +1,12 @@
-Welcome to the se106a wiki!
+### 由於筆記不多 直接記錄在以下
+* [如何在github建立靜態網站](http://blog.kejyun.com/2013/06/Build-Web-Page-On-Github.html)
+* [開發人員看測試之TDD和BDD](https://read01.com/zh-tw/J0EmNQ.html#.Wldw5aiWbIU)
+* [mocha](https://mochajs.org/)
+* [mocha教學](http://www.ruanyifeng.com/blog/2015/12/a-mocha-tutorial-of-examples.html)
+* [chai](http://chaijs.com/)
+* [travis-ci教學](https://www.youtube.com/watch?v=Y0K2H5lUwLE)
+* [BABEL](https://babeljs.io/)
+* [軟體開發的團隊組織分享](https://www.youtube.com/watch?v=iWtME64Y8mk)
+* [重構 refactor](https://www.youtube.com/watch?v=CSBDYtk9A6E)
+* [npm打包與發行](https://www.youtube.com/watch?v=_Rw6LyLSufw&t=893s)
+* [軟體工程課程總結](https://www.youtube.com/watch?v=nseAgQTN_GQ)
