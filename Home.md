@@ -1,6 +1,8 @@
 ### 由於筆記不多 直接記錄在以下
 * [如何在github建立靜態網站](http://blog.kejyun.com/2013/06/Build-Web-Page-On-Github.html)
 * [開發人員看測試之TDD和BDD](https://read01.com/zh-tw/J0EmNQ.html#.Wldw5aiWbIU)
+* [gitflow](https://gitbook.tw/chapters/gitflow/why-need-git-flow.html)
+* [githubflow](http://www.ruanyifeng.com/blog/2015/12/git-workflow.html)
 * [mocha](https://mochajs.org/)
 * [mocha教學](http://www.ruanyifeng.com/blog/2015/12/a-mocha-tutorial-of-examples.html)
 * [chai](http://chaijs.com/)
